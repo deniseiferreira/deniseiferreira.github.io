@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Denise Ventura</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#04050d">
+<!-- Works both on the live site (any depth, e.g. /a/b/c) and when opened from the folder or the preview -->
+<script>document.write('<base href="' + (/(^|\.)deniseventura\.design$|\.github\.io$/.test(location.hostname) ? '/' : './') + '">');</script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  /* 404 only: the hero fills the screen; everything else comes from styles.css */
+  .nf-msg { color: var(--fg-2); font-size: 17px; line-height: 1.55; max-width: 34ch; margin-top: 12px; }
+  .nf-count { color: var(--fg); font-variant-numeric: tabular-nums; }
+  .nf-stay {
+    font-family: var(--mono); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--fg-2); background: none; border: 0; padding: 12px 0; cursor: pointer;
+    text-decoration: underline; text-underline-offset: 4px;
+  }
+  .nf-stay:hover { color: var(--fg); }
+  .hero-cta { flex-wrap: wrap; row-gap: 8px; }
+  .hero-cta .btn { white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="./"><i class="brand-mark" aria-hidden="true"></i><span class="brand-name">Denise Ventura</span></a>
+</nav>
+
+<main>
+<header class="hero" id="top">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hud" aria-hidden="true">
+    <i class="hud-x"></i><i class="hud-y"></i>
+    <span class="hud-read mono"><b data-lat>38.7223°N</b> <b data-lon>09.1393°W</b></span>
+  </div>
+  <span class="frame-corner tl" aria-hidden="true"></span>
+  <span class="frame-corner tr" aria-hidden="true"></span>
+  <span class="frame-corner bl" aria-hidden="true"></span>
+  <span class="frame-corner br" aria-hidden="true"></span>
+
+  <div class="hero-inner wrap">
+    <div class="hero-meta">
+      <p class="label">deniseventura.design</p>
+      <p class="label hero-loc"><i class="live" aria-hidden="true"></i><span>Lisbon, Portugal</span><span class="coords" aria-hidden="true">38.7223°N / 9.1393°W</span></p>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="ln">Error 404</span>
+      <span class="ln accent">Page not</span>
+      <span class="ln accent">found</span>
+    </h1>
+
+    <div class="hero-foot">
+      <div class="roles">
+        <p>This page doesn’t exist or <em>has moved.</em></p>
+        <p class="nf-msg" id="nf-msg">You’ll be taken to the homepage in <span class="nf-count" id="nf-count">10</span>&nbsp;seconds.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-lg" href="./"><span>Go to the homepage</span><i class="arr" aria-hidden="true">→</i></a>
+        <button class="nf-stay" type="button" id="nf-stay">Stay on this page</button>
+      </div>
+    </div>
+  </div>
+</header>
+</main>
+
+<script src="js/notfound.js"></script>
+</body>
+</html>

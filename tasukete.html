@@ -1,330 +1,347 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tasukete — Denise Ventura</title>
-  <meta name="description" content="Case study: designing Tasukete, a community platform combining a service directory, geolocation, and social feed for foreigners in Japan.">
-  <link rel="canonical" href="https://deniseventura.design/tasukete.html">
-  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="apple-touch-icon" href="images/favicon.png">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Tasukete — Denise Ventura">
-  <meta property="og:description" content="Case study: designing Tasukete, a community platform combining a service directory, geolocation, and social feed for foreigners in Japan.">
-  <meta property="og:url" content="https://deniseventura.design/tasukete.html">
-  <meta property="og:image" content="https://deniseventura.design/images/tasukete/T_home.png">
-  <meta property="og:site_name" content="Denise Ventura">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tasukete — Denise Ventura">
-  <meta name="twitter:description" content="Case study: designing Tasukete, a community platform combining a service directory, geolocation, and social feed for foreigners in Japan.">
-  <meta name="twitter:image" content="https://deniseventura.design/images/tasukete/T_home.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    "name": "Tasukete Community Platform",
-    "description": "Case study: designing Tasukete, a community platform combining a service directory, geolocation, and social feed for foreigners in Japan.",
-    "image": "images/tasukete/T_home.png",
-    "genre": ["Product Design", "Community Platform", "Branding"],
-    "author": {
-      "@type": "Person",
-      "name": "Denise Ventura"
-    }
-  }
-  </script>
-  <link rel="stylesheet" href="css/global.css">
-  <link rel="stylesheet" href="css/tasukete.css">
-  <script defer src="js/menu.js"></script>
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="740c7a55-43b6-4b2c-aded-6cbcceb98bc6"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://deniseventura.design/tasukete.html">
+<title>Tasukete — Denise Ventura</title>
+<meta name="description" content="Tasukete: a local life assistant that helps foreign residents in Japan move from a real-life need to a confident next step, with trusted information and community knowledge.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://deniseventura.design/tasukete.html">
+<meta property="og:title" content="Tasukete — Denise Ventura">
+<meta property="og:description" content="Tasukete: a local life assistant that helps foreign residents in Japan move from a real-life need to a confident next step, with trusted information and community knowledge.">
+<meta property="og:image" content="https://deniseventura.design/images/tasukete26/next.jpg">
+<meta property="og:site_name" content="Denise Ventura">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://deniseventura.design/images/tasukete26/next.jpg">
+<meta name="theme-color" content="#060708">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/case.css">
 </head>
 <body>
-  <!-- Desktop Nav -->
-  <nav class="nav" aria-label="Main">
-    <a href="index.html" class="nav-brand">Denise Ventura</a>
-    <div class="nav-right">
-      <div class="nav-center">
-        <a href="index.html#work">Work</a>
-        <a href="index.html#about">About</a>
-      </div>
-      <a href="mailto:hey@deniseventura.design" class="btn-hello">Say Hello!</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="nav-progress" aria-hidden="true"><span></span></div>
+  <a class="brand" href="./"><i class="brand-mark" aria-hidden="true"></i><span class="brand-name">Denise Ventura</span></a>
+  <span class="nav-clock mono" aria-hidden="true">LIS <span data-clock>--:--:--</span></span>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span></button>
+  <div class="nav-right" id="nav-menu">
+    <a class="nav-link" href="./#work">Work</a>
+    <a class="nav-link" href="./#about">About</a>
+    <a class="btn btn-sm" href="mailto:hey@deniseventura.design">Work with me</a>
+  </div>
+</nav>
+
+<div class="c-hud" aria-hidden="true"><i></i><span>[<b data-hud-num>01</b>]</span><span data-hud-name>The problem</span><span class="pct" data-hud-pct>0%</span></div>
+
+<main>
+
+<header class="c-hero">
+  <div class="c-hero-media"><img width="2560" height="1440" src="images/tasukete26/hero.jpg" alt="" style="object-position: 90% 50%"></div>
+  <div class="c-hero-grid" aria-hidden="true"></div>
+  <div class="c-scan" aria-hidden="true"></div>
+  <span class="frame-corner tl" aria-hidden="true"></span>
+  <span class="frame-corner tr" aria-hidden="true"></span>
+
+  <div class="c-hero-inner wrap">
+    <div class="c-crumb">
+      <a class="c-back" href="./#work"><i aria-hidden="true">←</i> Case Studies</a>
+      <span class="c-id" aria-hidden="true">CS <b>04</b> / 05 — 2019</span>
     </div>
-  </nav>
+    <div class="c-tags"><span>Community</span><span>AI Assistant</span><span>Product Concept &amp; Strategy</span></div>
+    <h1 class="c-title">Lost in translation,<br>every single day</h1>
+    <p class="c-sub">Tasukete (助けて, “help me”) is a local life assistant for foreign residents in Japan: it helps people move from a real-life need to a confident next step, with trusted information and community knowledge.</p>
+    <dl class="c-meta">
+      <div><dt>My Role</dt><dd><span class="nw">Co-Founder</span> · <span class="nw">Product Design</span></dd></div>
+      <div><dt>Type</dt><dd>Independent Project</dd></div>
+      <div><dt>Scope</dt><dd><span class="nw">UX Research</span> · <span class="nw">Product Strategy</span> · <span class="nw">UX/UI Design</span> · <span class="nw">Design System</span> · <span class="nw">Branding</span></dd></div>
+      <div><dt>Platform</dt><dd>Mobile App &amp; Desktop Web</dd></div>
+    </dl>
+  </div>
+</header>
 
-  <!-- Mobile Nav -->
-  <header class="m-nav">
-    <a href="index.html" class="m-nav-brand">Denise Ventura</a>
-    <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="m-menu">
-      <span></span><span></span><span></span>
-    </button>
-  </header>
-
-  <div class="m-menu-overlay" aria-hidden="true"></div>
-
-  <nav class="m-menu" id="m-menu" aria-label="Main">
-    <a href="index.html#work" class="m-menu-link">Work</a>
-    <a href="index.html#about" class="m-menu-link">About</a>
-    <div class="m-menu-cta">
-      <a href="mailto:hey@deniseventura.design" class="m-menu-btn">Say Hello!</a>
+<!-- 01 -->
+<section class="c-sec" data-sec="The problem" data-num="01">
+  <div class="wrap">
+    <div class="c-head tk-problem-head">
+      <p class="label">01: The problem</p>
+      <h2 class="c-h2">Language barriers turn daily life into a daily struggle</h2>
+      <p class="c-lead">Services are rarely available in your language, information is scattered across dozens of sources, and asking for help has a social cost. A simple task, like finding a clinic, becomes hours of searching and second-guessing.</p>
     </div>
-  </nav>
 
-  <main id="main-content" tabindex="-1">
+    <div class="tk-problem">
+      <figure class="c-fig">
+        <img width="1200" height="1587" src="images/tasukete26/Journeymap_tasukete.png" alt="Hand-drawn journey map of a foreign resident looking for a service in Japan: need arises, search the web, locate on Google Maps, go to the nearest service, use a translation app, get lost in translation, ask the expat community, visit a foreigners’ support centre, leave frustrated, ending in a waste of time and money." loading="lazy">
+        <figcaption>The search for solutions, a foreigner’s service journey</figcaption>
+      </figure>
 
-  <!-- ========== HERO ========== -->
-  <section class="cs-hero tasukete-hero" style="background-image:url('images/tasukete/T_home.png')">
-    <div class="cs-hero-overlay tasukete-overlay"></div>
-    <div class="cs-hero-content">
-      <div class="cs-tag-row">
-        <span class="cs-tag cs-tag-blue">Product Design</span>
-        <span class="cs-tag cs-tag-green">Community</span>
-        <span class="cs-tag cs-tag-gray">Web</span>
+      <div class="c-cards c4 c-block-sm">
+        <article class="c-card"><span class="num">P.01</span><h3>Fragmented information</h3><p>Forums, maps, and Facebook groups, in several languages. No single place to start.</p></article>
+        <article class="c-card"><span class="num">P.02</span><h3>Unclear language support</h3><p>Does “English available” mean the doctor, the reception, or a leaflet?</p></article>
+        <article class="c-card"><span class="num">P.03</span><h3>Uncertain reliability</h3><p>Hard to tell whether information or reviews are current and trustworthy.</p></article>
+        <article class="c-card"><span class="num">P.04</span><h3>No help with the next step</h3><p>Finding a provider doesn’t explain what to say, bring, or do next.</p></article>
       </div>
-      <h1 class="cs-hero-title">Lost in translation,<br>every single day</h1>
-      <p class="cs-hero-sub">A community platform designed to help foreigners navigate daily life in Japan, combining a service directory, geolocation, and social feed in one place.</p>
     </div>
-  </section>
+    <blockquote class="c-quote c-block tk-quote">
+      <p>How might we help foreign residents understand their options, make informed decisions, and take the next step in everyday life in Japan?</p>
+      <cite>Design challenge</cite>
+    </blockquote>
+  </div>
+</section>
 
-  <!-- ========== META STRIP ========== -->
-  <div class="meta-strip">
-    <div class="meta-strip-inner">
-      <div class="meta-item">
-        <span class="meta-label">MY ROLE</span>
-        <span class="meta-value">Co-Founder · Product Design · Branding</span>
+<!-- 02 -->
+<section class="c-sec" data-sec="Research" data-num="02">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">02: Research</p>
+      <h2 class="c-h2">Finding information is not the same as completing a task</h2>
+      <p class="c-lead">The journey map made the pattern clear: finding a service was only the beginning. The friction came afterwards, when people had to judge whether it suited them, communicate, prepare, and act.</p>
+    </div>
+    <ul class="c-rows methods">
+      <li><span class="k">01</span><div class="v"><strong>User interviews</strong><span>Foreign residents of multiple nationalities, focused on service discovery, daily friction, and reliance on community.</span></div></li>
+      <li><span class="k">02</span><div class="v"><strong>Experience mapping</strong><span>Traced the service journey end to end to locate friction points and emotional lows.</span></div></li>
+      <li><span class="k">03</span><div class="v"><strong>Platform audit</strong><span>Expat platforms, service directories, and community apps, reviewed for feature gaps and trust signals.</span></div></li>
+    </ul>
+
+    <div class="c-process c-block">
+      <div class="c-process-rail" aria-hidden="true"><span></span></div>
+      <ol>
+        <li><span class="c-step">1</span><span class="phase">Interviews · Mapping · Audit</span><h3>Research</h3><p>User interviews with foreign residents, an experience map of the service journey, and a platform audit. Decision: design the whole task, because finding a service is only the beginning.</p></li>
+        <li><span class="c-step">2</span><span class="phase">How might we</span><h3>Definition</h3><p>One question: help residents understand their options, decide, and take the next step. Decision: start from the person’s need, not a directory category.</p></li>
+        <li><span class="c-step">3</span><span class="phase">2019 · Brand &amp; MVP</span><h3>Brand &amp; Beta</h3><p>A brand built from scratch, and an MVP of the directory and community tested in private beta with foreign residents in Japan. Decision: local knowledge in one place.</p></li>
+        <li><span class="c-step">4</span><span class="phase">2026 · AI companion</span><h3>Redesign</h3><p>Three layers: AI assistant, trusted directory, and community. Decision: trust before features, with a source and a last-confirmed date on every detail.</p></li>
+        <li><span class="c-step">5</span><span class="phase">Mobile &amp; Desktop</span><h3>Prototyping</h3><p>An interactive prototype for the mobile app and desktop web. Decision: exploring stays open to everyone, and sign-in only appears when the assistant needs to remember you.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="c-sec" data-sec="The solution" data-num="03">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">03: The solution</p>
+      <h2 class="c-h2">An AI-powered companion for foreign residents</h2>
+      <p class="c-lead">Instead of starting from a directory category, Tasukete starts from the person’s need and stays with them until the next step is done.</p>
+    </div>
+
+    <ol class="tk-path">
+      <li><span>01</span>Describe</li>
+      <li><span>02</span>Discover</li>
+      <li><span>03</span>Understand</li>
+      <li><span>04</span>Prepare</li>
+      <li class="goal"><span>05</span>Act</li>
+    </ol>
+
+    <div class="c-cards c-block-sm">
+      <article class="c-card"><span class="num">S.01</span><h3>AI assistant</h3><p>Understands a need described in your own words, asks only what’s missing and explains its sources.</p></article>
+      <article class="c-card"><span class="num">S.02</span><h3>Trusted local directory</h3><p>Services with area, language, and accessibility, each detail shown with its source and last-confirmed date.</p></article>
+      <article class="c-card"><span class="num">S.03</span><h3>Community knowledge</h3><p>Questions, answers, and reviews from residents, clearly labelled as community contributions.</p></article>
+    </div>
+
+
+    <div class="c-screen c-block">
+      <div class="c-screen-text">
+        <p class="label">Explore like a local</p>
+        <h3 class="c-h3">It feels local from the first tap</h3>
+        <p>Choose your language once. Home starts with a question, not a menu, and every place shows whether it supports your language.</p>
+        <ul class="c-checks">
+          <li><i aria-hidden="true">↑</i><span>Categories built around real needs: clinics, food, city office, homes</span></li>
+          <li><i aria-hidden="true">↑</i><span>A language badge on every place</span></li>
+          <li><i aria-hidden="true">↑</i><span>Saved collections grouped by life task, like “Clinic visit” or “New home”</span></li>
+        </ul>
       </div>
-      <div class="meta-item">
-        <span class="meta-label">TYPE</span>
-        <span class="meta-value">Beta Version</span>
+      <div class="c-gallery g3 phones">
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/language.webp" alt="Language selection screen: “Hi! Which language?” with English selected, plus Japanese, Chinese, Korean, Spanish, and Vietnamese." loading="lazy"></div></figure>
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/home.webp" alt="Home screen: “Good evening, Sofia. What do you need today?” with a search bar, category tiles for clinics, food, city office, and homes, and a nearby clinic tagged English." loading="lazy"></div></figure>
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/saved.webp" alt="Saved screen with collections: Clinic visit, New home, Food near me, and Weekend, each with photos of the places inside." loading="lazy"></div></figure>
       </div>
-      <div class="meta-item">
-        <span class="meta-label">SCOPE</span>
-        <span class="meta-value">Research · UX/UI · Branding</span>
+    </div>
+
+    <div class="c-screen flip c-block">
+      <div class="c-screen-text">
+        <p class="label">AI assistant</p>
+        <h3 class="c-h3">Ask in your own words</h3>
+        <p>Describe what you need in any language. The assistant answers with nearby options that speak your language, each showing when it was last confirmed.</p>
+        <ul class="c-checks">
+          <li><i aria-hidden="true">↑</i><span>Type or speak, in any language</span></li>
+          <li><i aria-hidden="true">↑</i><span>Suggested tasks to start: a clinic in English, sending a parcel, city office help</span></li>
+          <li><i aria-hidden="true">↑</i><span>Every result shows its language and how recently it was confirmed</span></li>
+        </ul>
       </div>
-      <div class="meta-item">
-        <span class="meta-label">PLATFORM</span>
-        <span class="meta-value">Web Platform</span>
+      <div class="c-gallery g2 phones">
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/ask.webp" alt="Assistant screen: “What do you need?” with an “Ask in any language” input, a microphone, and suggestions such as A clinic in English, Send a parcel, Coin laundry, and City office help." loading="lazy"></div></figure>
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/answer.webp" alt="Assistant answer: the request “A clinic where I can speak English” and the reply “Here are 2 nearby that speak English”, listing two clinics tagged English, one confirmed this month, with a “Make me a plan” button." loading="lazy"></div></figure>
+      </div>
+    </div>
+
+    <div class="c-screen c-block">
+      <div class="c-screen-text">
+        <p class="label">Prepare and act</p>
+        <h3 class="c-h3">From a place to a plan</h3>
+        <p>A place page shows language support and what other residents experienced. “Make me a plan” turns it into a checklist, with the exact Japanese phrase to use when you call.</p>
+        <ul class="c-checks">
+          <li><i aria-hidden="true">↑</i><span>Call, get directions, ask, or save in one tap</span></li>
+          <li><i aria-hidden="true">↑</i><span>Community notes from residents, with their level</span></li>
+          <li><i aria-hidden="true">↑</i><span>A step-by-step plan, with phrases in Japanese and your language</span></li>
+        </ul>
+      </div>
+      <div class="c-gallery g2 phones">
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/place.webp" alt="Place page for Example Family Clinic: rating 4.6, 1.2 km, an English badge, Call, Go, Ask, and Save actions, a resident note “Staff switched to English right away.” from a level 6 Local guide, and a Check in button." loading="lazy"></div></figure>
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/plan.webp" alt="“Your clinic plan” with progress 2 of 4: choose a clinic and find your insurance card are done; write down how you feel and call to book remain. Below, a phrase to say when calling in Japanese with its English translation, and a Call the clinic button." loading="lazy"></div></figure>
+      </div>
+    </div>
+
+    <div class="tk-desk c-block">
+      <div class="tk-desk-head">
+        <p class="label">Desktop web</p>
+        <h3 class="c-h3">The same companion, on a bigger screen</h3>
+        <p>On desktop, Tasukete becomes a place to plan: browse by need, compare options on a map, and read the community side by side. Exploring stays open to everyone. Sign-in only appears when the assistant needs to remember you.</p>
+      </div>
+      <figure class="c-fig tk-browser"><div class="tk-bar" aria-hidden="true"><i></i><i></i><i></i><span>tasukete.app</span></div><img width="1520" height="950" src="images/tasukete26/desk-home.webp" alt="Desktop home: “Good evening, Sofia. What do you need today?” with a search bar, an Ask Tasukete button, a map of places nearby, Browse by need tiles for clinics, food, city office, and homes, and nearby places tagged English." loading="lazy"><figcaption>Home: start from a need, with places nearby on the map</figcaption></figure>
+      <div class="c-gallery g2">
+        <figure class="c-fig tk-browser"><div class="tk-bar" aria-hidden="true"><i></i><i></i><i></i><span>tasukete.app</span></div><img width="1520" height="950" src="images/tasukete26/desk-map.webp" alt="Places near you: a list of clinics, cafés, a ramen shop, and the ward office, each tagged English, next to a map with the Example Family Clinic selected." loading="lazy"><figcaption>Map: list and map side by side, filtered by need</figcaption></figure>
+        <figure class="c-fig tk-browser"><div class="tk-bar" aria-hidden="true"><i></i><i></i><i></i><span>tasukete.app</span></div><img width="1520" height="950" src="images/tasukete26/desk-place.webp" alt="Example Family Clinic page: rating 4.6 from 128 reviews, 1.2 km, “English confirmed this month”, a photo gallery, actions to call, get directions, ask about it, or save, and a Going there? map." loading="lazy"><figcaption>Place: language support and when it was confirmed</figcaption></figure>
+        <figure class="c-fig tk-browser"><div class="tk-bar" aria-hidden="true"><i></i><i></i><i></i><span>tasukete.app</span></div><img width="1520" height="950" src="images/tasukete26/desk-community.webp" alt="Desktop community: topics for health, homes, food, Japanese, and events, popular posts such as a hanami picnic, a Start a post button, and the community guidelines." loading="lazy"><figcaption>Community: topics, posts and guidelines in one view</figcaption></figure>
+        <figure class="c-fig tk-browser"><div class="tk-bar" aria-hidden="true"><i></i><i></i><i></i><span>tasukete.app</span></div><img width="1520" height="950" src="images/tasukete26/desk-gate.webp" alt="Sign in to ask Tasukete dialog over the home page, listing answers that remember your area and language, saved plans, and conversation history you control. A note says exploring the map, places, reviews, and community stays free, no account needed." loading="lazy"><figcaption>Sign-in only when it adds value; exploring stays free</figcaption></figure>
+      </div>
+    </div>
+
+    <!-- Interactive prototype -->
+    <div class="tk-proto c-block" data-mode="mobile">
+      <div class="tk-proto-text">
+        <p class="label">Interactive prototype</p>
+        <h3 class="c-h3">Try it yourself</h3>
+        <p>Explore the app: choose your language, find a place, ask the community, and save what you need. Open the desktop prototype to try the web version.</p>
+        <a class="ulink tk-open" href="https://www.figma.com/proto/00KnBQeHtKqbVLnH4cyQ7m/Tasukete-2026?node-id=198-425&amp;starting-point-node-id=198%3A425&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener" aria-describedby="new-tab-note">Open the Desktop Prototype in a new tab →</a>
+      </div>
+      <!-- Prototypes: to be replaced by videos later -->
+      <div class="tk-device" id="tk-pane-m">
+        <iframe title="Tasukete mobile prototype" loading="lazy" allowfullscreen
+          src="https://embed.figma.com/proto/00KnBQeHtKqbVLnH4cyQ7m/Tasukete-2026?node-id=126-314&amp;starting-point-node-id=126%3A314&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1&amp;embed-host=share"></iframe>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- ========== 01: THE PROBLEM ========== -->
-  <div class="cs-sec cs-sec-cream">
-    <div class="cs-cont">
-      <div class="narrow">
-        <p class="sec-tag">01: THE PROBLEM</p>
-        <h2 class="sec-title">Language barriers turn daily life into a daily struggle</h2>
-        <p class="sec-lead">Many foreigners in Japan face compounding challenges: services aren't available in their language, information is fragmented across dozens of sources, and the social cost of asking for help is high. The result is isolation, not just from society, but from basic services.</p>
-      </div>
-
-      <div class="prob-row">
-        <div class="prob-card">
-          <span class="card-num">P.01</span>
-          <h3 class="card-title">Information fragmentation</h3>
-          <p class="card-desc">No single source for multilingual services. Foreigners piece together information from forums, Facebook groups, and word of mouth, unreliable and exhausting.</p>
-        </div>
-        <div class="prob-card">
-          <span class="card-num">P.02</span>
-          <h3 class="card-title">No trusted resource layer</h3>
-          <p class="card-desc">Existing services lacked ratings or language proficiency indicators, making it impossible to know which providers could actually help.</p>
-        </div>
-        <div class="prob-card">
-          <span class="card-num">P.03</span>
-          <h3 class="card-title">Social isolation</h3>
-          <p class="card-desc">Without a community of people in the same situation, newcomers had no one to ask. The knowledge existed; it just wasn't connected.</p>
-        </div>
-      </div>
-
-      <img src="images/tasukete/Journeymap_tasukete.png" alt="Hand-drawn journey map of a foreign resident looking for a service in Japan: need arises, search the web, locate on Google Maps, go to the nearest service, use a translation app, get lost in translation, ask the expat community, visit a foreigners support center, leave frustrated, ending in a waste of time and money." class="cs-img">
-      <p class="cs-caption">Journey map: The Search for Solutions. A Foreigner's Service Journey</p>
+<!-- 04 -->
+<section class="c-sec" data-sec="Designing for trust" data-num="04">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">04: Designing for trust</p>
+      <h2 class="c-h2">Every answer shows where it comes from</h2>
+      <p class="c-lead">For newcomers, knowing how reliable something is matters as much as the answer itself. The assistant explains what a recommendation is based on, says when information is uncertain, and always leaves a route to a person.</p>
     </div>
-  </div>
 
-  <!-- ========== 02: RESEARCH ========== -->
-  <div class="cs-sec cs-sec-white">
-    <div class="cs-cont">
-      <div class="narrow">
-        <p class="sec-tag">02: RESEARCH</p>
-        <h2 class="sec-title">Understanding the foreigner's service journey</h2>
-        <p class="sec-lead">Research mapped the actual experience of finding services as a foreigner in Japan, from initial search, through failed attempts, to established workarounds. Interviews revealed consistent patterns of friction and social dependency.</p>
-      </div>
-
-      <div class="meth-list">
-        <div class="meth-item">
-          <div class="meth-badge">01</div>
-          <div class="meth-content">
-            <p class="meth-title">User interviews</p>
-            <p class="meth-desc">Sessions with foreign residents in Japan across multiple nationalities, focused on service discovery, daily friction, and community reliance.</p>
-          </div>
-        </div>
-        <div class="meth-item">
-          <div class="meth-badge">02</div>
-          <div class="meth-content">
-            <p class="meth-title">Journey mapping</p>
-            <p class="meth-desc">Mapped 'The Search for Solutions: A Foreigner's Service Journey' to identify critical friction points and emotional lows.</p>
-          </div>
-        </div>
-        <div class="meth-item">
-          <div class="meth-badge">03</div>
-          <div class="meth-content">
-            <p class="meth-title">Platform audit</p>
-            <p class="meth-desc">Competitive review of expat platforms, service directories, and community apps, identifying feature gaps and trust signals.</p>
-          </div>
-        </div>
-      </div>
-
-      <img src="images/tasukete/wireframing.png" alt="Wireframe flow of the Tasukete website, linking the home page to profile, results, detail pages and forms." class="cs-img">
+    <div class="tk-trust">
+      <ul class="tk-src tk-src-row">
+        <li><span class="s-off">Official</span>From official or public listings</li>
+        <li><span class="s-pro">Provider-confirmed</span>Confirmed by the provider, with a date</li>
+        <li><span class="s-com">Community</span>Shared by residents; experiences may vary</li>
+        <li><span class="s-not">Not confirmed</span>Missing, uncertain, or possibly outdated</li>
+      </ul>
     </div>
-  </div>
 
-  <!-- ========== 03: THE SOLUTION ========== -->
-  <div class="cs-sec cs-sec-cream">
-    <div class="cs-cont">
-      <div class="narrow" style="max-width: none;">
-        <p class="sec-tag">03: THE SOLUTION</p>
-        <h2 class="sec-title">One platform. Directory, community, and maps.</h2>
-        <p class="sec-lead">Tasukete combines three layers that expats already use separately, a service directory, a community feed, and geolocation, into a single coherent platform designed for daily use.</p>
+    <div class="c-screen flip c-block">
+      <div class="c-screen-text">
+        <p class="label">Community and progress</p>
+        <h3 class="c-h3">A community that helps you settle in</h3>
+        <p>Residents share questions, events, and tips. Reputation rewards real-life progress and contributions others find useful, never time spent in the app.</p>
+        <ul class="c-checks">
+          <li><i aria-hidden="true">↑</i><span>Topics for everyday life: health, homes, food, Japanese, events</span></li>
+          <li><i aria-hidden="true">↑</i><span>A settling-in path that follows your first year in Japan</span></li>
+          <li><i aria-hidden="true">↑</i><span>Levels from Newcomer to Mentor, with no streaks or leaderboards</span></li>
+        </ul>
       </div>
-
-      <div class="tasukete-screens">
-        <div class="tasukete-col">
-          <img src="images/tasukete/tasukete1.png" alt="Tasukete login page with a “Log into Facebook” form." class="tasukete-screen">
-          <img src="images/tasukete/tasukete3.png" alt="Service page for a hospital: photo, description, reviews, contact details, opening hours and a map." class="tasukete-screen">
-        </div>
-        <div class="tasukete-col">
-          <img src="images/tasukete/tasukete2.png" alt="Tasukete home page: Top Services, Top Products, Top Articles and Top Questions beside a map of Japan." class="tasukete-screen">
-          <img src="images/tasukete/tasukete4.png" alt="User profile page with a level badge, favourites, and their services, products, articles and questions." class="tasukete-screen">
-        </div>
-        <div class="tasukete-col">
-          <img src="images/tasukete/tasukete5.png" alt="Add New Service form with fields for the service details, a map marker, photos and opening hours." class="tasukete-screen">
-        </div>
-      </div>
-
-      <div class="sol-row tasukete-sol-row-3">
-        <div class="sol-card">
-          <img src="images/icons/card-dividers.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Service directory</h3>
-          <p class="sol-card-desc">Organised by type, location, and language accessibility, users quickly find services categorised around real needs.</p>
-        </div>
-        <div class="sol-card">
-          <img src="images/icons/pin.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Geolocation</h3>
-          <p class="sol-card-desc">Shows relevant services nearby in real time, making discovery efficient and tailored to the user's current location.</p>
-        </div>
-        <div class="sol-card">
-          <img src="images/icons/speech-bubble.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Community feed</h3>
-          <p class="sol-card-desc">Users post questions, share experiences, and review services, creating a self-sustaining, collaborative knowledge base.</p>
-        </div>
-      </div>
-      <div class="sol-row">
-        <div class="sol-card">
-          <img src="images/icons/medal.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Gamification</h3>
-          <p class="sol-card-desc">Reputation scores reward contributions, reviews, answers, and shared insights. Drives participation and recognition.</p>
-        </div>
-        <div class="sol-card">
-          <img src="images/icons/star.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Reviews &amp; ratings</h3>
-          <p class="sol-card-desc">Transparency layer ensuring users make informed decisions based on service quality and language proficiency ratings.</p>
-        </div>
+      <div class="c-gallery g2 phones">
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/community.webp" alt="Community feed with topics (Health, Homes, Food, Japanese, and Events) and posts such as “Hanami picnic this Saturday, who’s in?” and a ramen place with an English menu, with upvotes, comments, and a Post button." loading="lazy"></div></figure>
+        <figure class="c-phone"><div class="ph"><img width="780" height="1688" src="images/tasukete26/quests.webp" alt="“Settling-in path”: your first year, 5 of 10 done. Next up: send your first parcel (+30 XP, Example Post Office, 0.5 km). Week 1 Arrive is complete: register your address, get a phone plan, find your nearest clinic. Month 1 Set up starts with joining National Health Insurance." loading="lazy"></div></figure>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- ========== 04: OUTCOMES ========== -->
-  <div class="cs-sec cs-sec-dark">
-    <div class="cs-cont cs-v-80">
-      <div class="narrow">
-        <p class="sec-tag" style="color:rgba(255,255,255,0.5)">04: OUTCOMES</p>
-        <h2 class="sec-title sec-title-white">Validated by the<br>community it was built for.</h2>
-        <p class="sec-lead sec-lead-white">A functional MVP was tested in private beta with expatriates in Japan. The platform's value and usability were validated through real usage, demonstrating strong potential even before organic growth.</p>
-      </div>
-
-      <div class="met-row">
-        <div class="met-item">
-          <span class="met-val">5</span>
-          <span class="met-lbl">Core features shipped</span>
-        </div>
-        <div class="met-item">
-          <span class="met-val">β</span>
-          <span class="met-lbl">Tested in private beta</span>
-        </div>
-        <div class="met-item">
-          <span class="met-val">3</span>
-          <span class="met-lbl">Layers in one platform</span>
-        </div>
-        <div class="met-item">
-          <span class="met-val">1</span>
-          <span class="met-lbl">Brand built from scratch</span>
-        </div>
-      </div>
+<!-- 05 -->
+<section class="c-sec" data-sec="Outcomes" data-num="05">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">05: Outcomes</p>
+      <h2 class="c-h2">Validated by the community it was built for</h2>
+      <p class="c-lead">A working MVP of the directory and community was tested in private beta with foreign residents in Japan, confirming the value of local knowledge in one place. The assistant experience is the next step to validate.</p>
+    </div>
+    <div class="c-metrics" style="--n:4">
+      <div class="c-metric"><span class="val">β</span><span class="lbl">Tested in private beta</span></div>
+      <div class="c-metric"><span class="val">3</span><span class="lbl">Layers: assistant, directory, community</span></div>
+      <div class="c-metric"><span class="val">4</span><span class="lbl">Source types on every detail</span></div>
+      <div class="c-metric"><span class="val">1</span><span class="lbl">North-star metric: task resolution rate</span></div>
     </div>
   </div>
+</section>
 
-  <!-- ========== 05: REFLECTION ========== -->
-  <div class="cs-sec cs-sec-cream">
-    <div class="cs-cont">
-      <div class="narrow">
-        <p class="sec-tag">05: REFLECTION</p>
-        <h2 class="sec-title">Impact &amp; Insights</h2>
-        <p class="sec-lead">Building for a diaspora community taught me that the hardest UX problem isn't navigation. It's trust. Users won't engage until the platform feels like it belongs to people like them.</p>
-      </div>
-
-      <div class="rf-row">
-        <div class="rf-card">
-          <img src="images/icons/handshake.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Trust before features</h3>
-          <p class="rf-desc">The gamification and review systems weren't extras; they were the foundation. Without earned trust, no feature would drive meaningful contribution.</p>
-        </div>
-        <div class="rf-card">
-          <img src="images/icons/briefcase.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Platforms are business models</h3>
-          <p class="rf-desc">Making Tasukete self-sustaining required designing incentive structures, not just interfaces. The hardest design problem was economic, not visual.</p>
-        </div>
-        <div class="rf-card">
-          <img src="images/icons/tag.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Branding for belonging</h3>
-          <p class="rf-desc">The visual identity needed to feel warm and accessible without being naive about the real friction foreigners face daily.</p>
-        </div>
-        <div class="rf-card">
-          <img src="images/icons/refresh.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Iterate on the model, not just the UI</h3>
-          <p class="rf-desc">After MVP, the biggest open questions were about community moderation and content quality, UX challenges that live at the intersection of product and policy.</p>
-        </div>
-      </div>
+<!-- 06 -->
+<section class="c-sec" data-sec="Reflection" data-num="06">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">06: Reflection</p>
+      <h2 class="c-h2">Insights</h2>
+      <p class="c-lead">The hardest UX problem wasn’t navigation. It was trust: people won’t act on information until it feels reliable, and until the product feels like it belongs to people like them.</p>
+    </div>
+    <div class="c-cards c2">
+      <article class="c-card"><span class="num">R.01</span><h3>Design the whole experience, not the search</h3><p>The value is in what happens between finding something and acting on it. AI earns its place only where it shortens that gap.</p></article>
+      <article class="c-card"><span class="num">R.02</span><h3>Trust before features</h3><p>Sources, dates, and reviews are the foundation. Without earned trust, no feature drives meaningful contribution.</p></article>
+      <article class="c-card"><span class="num">R.03</span><h3>Keep people in control</h3><p>Editable answers, consent before saving preferences, and a route to the community or a person when the assistant isn’t enough.</p></article>
+      <article class="c-card"><span class="num">R.04</span><h3>Platforms are business models</h3><p>A self-sustaining community needs incentive structures, not just interfaces. Moderation and content quality sit where product meets policy.</p></article>
     </div>
   </div>
+</section>
 
-  <!-- ========== NEXT ========== -->
-  <div class="np-sec">
-    <p class="np-label">NEXT CASE STUDY</p>
-    <h2 class="np-title">Explore more work</h2>
-    <a href="index.html#work" class="np-btn">View all projects →</a>
+<!-- NEXT -->
+<section class="c-next">
+  <div class="wrap">
+    <div class="c-next-top">
+      <div>
+        <p class="label">Next case study</p>
+        <h2 class="h1">Explore more work</h2>
+      </div>
+      <a class="btn btn-lg" href="./#work"><span>View all projects</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+    <a class="c-next-card" href="crably.html">
+      <div class="txt">
+        <span class="mono"><b>05</b> / 2014 · UX Design · Design System</span>
+        <h3>Crably</h3>
+        <p>Designing a visual system and conversion-focused website for a CMS startup to establish market differentiation and build user trust from day one, contributing to subscription growth from 1 to 10+ countries.</p>
+        <span class="go">Read case study <i aria-hidden="true">→</i></span>
+      </div>
+      <div class="img"><img width="1247" height="712" src="images/crably/crably_outcome_hero.png" alt="" loading="lazy"></div>
+    </a>
   </div>
+</section>
+</main>
 
-  </main>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <span class="footer-brand">Denise Ventura</span>
-    <span class="footer-copy">© 2026. All rights reserved</span>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/denisefventura/" target="_blank" rel="noopener" aria-describedby="new-tab-note">LinkedIn</a>
-      <a href="https://github.com/deniseiferreira" target="_blank" rel="noopener" aria-describedby="new-tab-note">GitHub</a>
-      <a href="mailto:hey@deniseventura.design">Say Hello</a>
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-row">
+      <span class="foot-name">Denise Ventura</span>
+      <span class="mono foot-copy">© 2026. All rights reserved</span>
+      <div class="foot-links">
+        <a class="ulink" href="https://www.linkedin.com/in/denisefventura/" target="_blank" rel="noopener" aria-describedby="new-tab-note">LinkedIn</a>
+        <a class="ulink" href="https://github.com/deniseiferreira" target="_blank" rel="noopener" aria-describedby="new-tab-note">GitHub</a>
+        <a class="ulink" href="mailto:hey@deniseventura.design">Say Hello</a>
+      </div>
     </div>
-  </footer>
-  <footer class="m-footer">
-    <span class="m-footer-brand">Denise Ventura</span>
-    <span class="m-footer-copy">© 2026. All rights reserved</span>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/denisefventura/" target="_blank" rel="noopener" aria-describedby="new-tab-note">LinkedIn</a>
-      <a href="https://github.com/deniseiferreira" target="_blank" rel="noopener" aria-describedby="new-tab-note">GitHub</a>
-      <a href="mailto:hey@deniseventura.design">Say Hello</a>
-    </div>
-  </footer>
+    <div class="wordmark" aria-hidden="true"><span>Denise Ventura</span></div>
+  </div>
+</footer>
 
-  <p id="new-tab-note" hidden>Opens in a new tab</p>
+<p id="new-tab-note" hidden>Opens in a new tab</p>
 
+<script src="js/case.js"></script>
 </body>
 </html>

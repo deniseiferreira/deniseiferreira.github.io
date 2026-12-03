@@ -1,311 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KnoWaterleak — Denise Ventura</title>
-  <meta name="description" content="Case study: redesigning a GIS risk tool that surfaces pipe age, diameter, and risk directly on the map for water utility engineers.">
-  <link rel="canonical" href="https://deniseventura.design/knowaterleak.html">
-  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="apple-touch-icon" href="images/favicon.png">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="KnoWaterleak — Denise Ventura">
-  <meta property="og:description" content="Case study: redesigning a GIS risk tool that surfaces pipe age, diameter, and risk directly on the map for water utility engineers.">
-  <meta property="og:url" content="https://deniseventura.design/knowaterleak.html">
-  <meta property="og:image" content="https://deniseventura.design/images/knowaterleak/Pipes_3.png">
-  <meta property="og:site_name" content="Denise Ventura">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="KnoWaterleak — Denise Ventura">
-  <meta name="twitter:description" content="Case study: redesigning a GIS risk tool that surfaces pipe age, diameter, and risk directly on the map for water utility engineers.">
-  <meta name="twitter:image" content="https://deniseventura.design/images/knowaterleak/Pipes_3.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    "name": "KnoWaterleak GIS Risk Tool",
-    "description": "Case study: redesigning a GIS risk tool that surfaces pipe age, diameter, and risk directly on the map for water utility engineers.",
-    "image": "images/knowaterleak/Pipes_3.png",
-    "genre": ["Product Design", "GIS", "Data Visualization"],
-    "author": {
-      "@type": "Person",
-      "name": "Denise Ventura"
-    }
-  }
-  </script>
-  <link rel="stylesheet" href="css/global.css">
-<link rel="stylesheet" href="css/knowaterleak.css">
-  <script defer src="js/menu.js"></script>
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="740c7a55-43b6-4b2c-aded-6cbcceb98bc6"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://deniseventura.design/knowaterleak.html">
+<title>KnoWaterleak — Denise Ventura</title>
+<meta name="description" content="A visual tool redesigned to surface pipe age, diameter, and risk directly on infrastructure maps, eliminating layer switching for water utility engineers.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://deniseventura.design/knowaterleak.html">
+<meta property="og:title" content="KnoWaterleak — Denise Ventura">
+<meta property="og:description" content="A visual tool redesigned to surface pipe age, diameter, and risk directly on infrastructure maps, eliminating layer switching for water utility engineers.">
+<meta property="og:image" content="https://deniseventura.design/images/knowaterleak/Pipes_3.jpg">
+<meta property="og:site_name" content="Denise Ventura">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://deniseventura.design/images/knowaterleak/Pipes_3.jpg">
+<meta name="theme-color" content="#060708">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/case.css">
 </head>
 <body>
-  <!-- Desktop Nav -->
-  <nav class="nav" aria-label="Main">
-    <a href="index.html" class="nav-brand">Denise Ventura</a>
-    <div class="nav-right">
-      <div class="nav-center">
-        <a href="index.html#work">Work</a>
-        <a href="index.html#about">About</a>
-      </div>
-      <a href="mailto:hey@deniseventura.design" class="btn-hello">Say Hello!</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="nav-progress" aria-hidden="true"><span></span></div>
+  <a class="brand" href="./"><i class="brand-mark" aria-hidden="true"></i><span class="brand-name">Denise Ventura</span></a>
+  <span class="nav-clock mono" aria-hidden="true">LIS <span data-clock>--:--:--</span></span>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span></button>
+  <div class="nav-right" id="nav-menu">
+    <a class="nav-link" href="./#work">Work</a>
+    <a class="nav-link" href="./#about">About</a>
+    <a class="btn btn-sm" href="mailto:hey@deniseventura.design">Work with me</a>
+  </div>
+</nav>
+
+<div class="c-hud" aria-hidden="true"><i></i><span>[<b data-hud-num>01</b>]</span><span data-hud-name>The challenge</span><span class="pct" data-hud-pct>0%</span></div>
+
+<main>
+
+<header class="c-hero">
+  <div class="c-hero-media"><img width="1422" height="736" src="images/knowaterleak/Pipes_3.webp" alt=""></div>
+  <div class="c-hero-grid" aria-hidden="true"></div>
+  <div class="c-scan" aria-hidden="true"></div>
+  <span class="frame-corner tl" aria-hidden="true"></span>
+  <span class="frame-corner tr" aria-hidden="true"></span>
+
+  <div class="c-hero-inner wrap">
+    <div class="c-crumb">
+      <a class="c-back" href="./#work"><i aria-hidden="true">←</i> Case Studies</a>
+      <span class="c-id" aria-hidden="true">CS <b>03</b> / 05 — 2024–2025</span>
     </div>
-  </nav>
+    <div class="c-tags"><span>Space Tech</span><span>Product Strategy</span><span>Data Visualisation</span></div>
+    <h1 class="c-title">When data lives in layers, risk lives in the dark</h1>
+    <p class="c-sub">A visual tool redesigned to surface pipe age, diameter, and risk directly on infrastructure maps, eliminating layer switching for water utility engineers.</p>
+    <dl class="c-meta">
+      <div><dt>My Role</dt><dd>Product Design Lead</dd></div>
+      <div><dt>Type</dt><dd>In-house Project</dd></div>
+      <div><dt>Scope</dt><dd><span class="nw">UX Research</span> · <span class="nw">Product Strategy</span> · <span class="nw">UX/UI Design</span> · <span class="nw">Design System</span></dd></div>
+      <div><dt>Platform</dt><dd>Cloud-based Mapping</dd></div>
+    </dl>
+  </div>
+</header>
 
-  <!-- Mobile Nav -->
-  <header class="m-nav">
-    <a href="index.html" class="m-nav-brand">Denise Ventura</a>
-    <button type="button" class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="m-menu">
-      <span></span><span></span><span></span>
-    </button>
-  </header>
-
-  <div class="m-menu-overlay" aria-hidden="true"></div>
-
-  <nav class="m-menu" id="m-menu" aria-label="Main">
-    <a href="index.html#work" class="m-menu-link">Work</a>
-    <a href="index.html#about" class="m-menu-link">About</a>
-    <div class="m-menu-cta">
-      <a href="mailto:hey@deniseventura.design" class="m-menu-btn">Say Hello!</a>
+<!-- 01 -->
+<section class="c-sec" data-sec="The challenge" data-num="01">
+  <div class="wrap">
+    <div class="c-head tk-problem-head">
+      <p class="label">01: The challenge</p>
+      <h2 class="c-h2">Infrastructure data<br> buried in layers</h2>
+      <p class="c-lead">Municipalities managing ageing water infrastructure faced a critical gap: risk maps showed where pipes were, but not why they were at risk. Maintenance decisions relied on manual layer toggling, slow, error-prone, and invisible to field teams.</p>
     </div>
-  </nav>
 
-  <main id="main-content" tabindex="-1">
+    <div class="tk-problem">
+      <figure class="c-fig">
+        <img width="1200" height="1330" src="images/knowaterleak/journeymap.png" alt="Hand-drawn journey map of an engineer assessing pipe risk before the redesign: a hotspot appears on the risk map, the engineer asks why it is at risk, toggles layer after layer, meets overlapping and missing data, asks what the pipe is, as its installation year and diameter are missing, the information stays invisible to field teams, a complaint comes in, inspection is driven by the complaint, and decisions end up slow and error-prone." loading="lazy">
+        <figcaption>Assessing pipe risk before the redesign, an engineer’s journey</figcaption>
+      </figure>
 
-  <!-- ========== HERO ========== -->
-  <section class="cs-hero" style="background-image:url('images/knowaterleak/Pipes_3.png')">
-    <div class="cs-hero-overlay kw-overlay"></div>
-    <div class="cs-hero-content">
-      <div class="cs-tag-row">
-        <span class="cs-tag cs-tag-blue">Product Design</span>
-        <span class="cs-tag cs-tag-green">GIS · Mapping</span>
-        <span class="cs-tag cs-tag-gray">Satellite data</span>
+      <div class="c-cards c4 c-block-sm">
+        <article class="c-card"><span class="num">P.01</span><h3>Layer overload</h3><p>Separate attribute layers caused visual clutter and overlapping data. Engineers toggled between views rather than seeing the full picture at once.</p></article>
+        <article class="c-card"><span class="num">P.02</span><h3>No contextual risk signal</h3><p>Risk maps lacked pipe installation year and diameter, the two attributes that most directly explain why a section is flagged as high-risk.</p></article>
+        <article class="c-card"><span class="num">P.03</span><h3>Reactive maintenance</h3><p>Without clear multi-attribute context, inspection decisions were driven by complaints rather than proactive, data-informed prioritisation.</p></article>
       </div>
-      <h1 class="cs-hero-title">When data lives<br>in layers, risk lives<br>in the dark</h1>
-      <p class="cs-hero-sub">A visual tool redesigned to surface pipe age, diameter, and risk directly on infrastructure maps, eliminating layer switching for water utility engineers.</p>
     </div>
-  </section>
 
-  <!-- ========== META STRIP ========== -->
-  <div class="meta-strip">
-    <div class="meta-strip-inner">
-      <div class="meta-item">
-        <span class="meta-label">MY ROLE</span>
-        <span class="meta-value">Product Design Lead</span>
-      </div>
-      <div class="meta-item">
-        <span class="meta-label">TYPE</span>
-        <span class="meta-value">In-house Project</span>
-      </div>
-      <div class="meta-item">
-        <span class="meta-label">SCOPE</span>
-        <span class="meta-value">Research · Strategy · UX/UI Design</span>
-      </div>
-      <div class="meta-item">
-        <span class="meta-label">PLATFORM</span>
-        <span class="meta-value">Cloud-based Mapping</span>
-      </div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="c-sec" data-sec="Research &amp; process" data-num="02">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">02: Research &amp; process</p>
+      <h2 class="c-h2">Listening to engineers<br> in the field</h2>
+      <p class="c-lead">Contextual interviews with municipal engineers, infrastructure managers, and field teams revealed three consistent needs: contextual awareness of pipe conditions, quick visual interpretation, and clear prioritisation of risk hotspots.</p>
+    </div>
+    <ul class="c-rows methods">
+      <li><span class="k">01</span><div class="v"><strong>Contextual interviews</strong><span>Sessions with municipal engineers and infrastructure managers, focused on map usage, decision-making workflows, and inspection triggers.</span></div></li>
+      <li><span class="k">02</span><div class="v"><strong>Field observation</strong><span>Observed inspection workflows and live map usage to capture real behaviour rather than self-reported patterns.</span></div></li>
+      <li><span class="k">03</span><div class="v"><strong>Competitive audit</strong><span>Reviewed existing GIS and infrastructure management platforms to identify best practices in attribute visualisation.</span></div></li>
+    </ul>
+
+    <div class="c-process c-block">
+      <div class="c-process-rail" aria-hidden="true"><span></span></div>
+      <ol>
+        <li><span class="c-step">1</span><span class="phase">Interviews · Observation · Audit</span><h3>Discovery</h3><p>Contextual interviews with engineers, managers, and field teams, observation of inspection workflows, and a GIS competitive audit. Decision: learn from watching engineers at work, not only from asking them.</p></li>
+        <li><span class="c-step">2</span><span class="phase">Synthesis</span><h3>Definition</h3><p>Findings framed as three needs: context on pipe condition, quick visual reading, and clear risk hotspots. Decision: installation year and diameter are the attributes that explain risk.</p></li>
+        <li><span class="c-step">3</span><span class="phase">Product strategy</span><h3>Framing</h3><p>The feature had to work within one map layer, alongside leak risk. Decision: add the information to the layer engineers already trust, instead of adding more layers.</p></li>
+        <li><span class="c-step">4</span><span class="phase">UX/UI design</span><h3>Design</h3><p>Two attributes combined in one view, with a clear hierarchy between them and the legend as part of the structure. Decision: colour for age, thickness for diameter.</p></li>
+        <li><span class="c-step">5</span><span class="phase">Design system</span><h3>Scalability</h3><p>Every encoding choice reviewed across zoom levels and for future attributes, in a modular design. Decision: ready for a third or fourth attribute from the start.</p></li>
+      </ol>
     </div>
   </div>
+</section>
 
-  <!-- ========== 01: THE CHALLENGE ========== -->
-  <div class="cs-sec cs-sec-cream">
-    <div class="cs-cont cs-v-100-48">
-      <div class="narrow kw-wide">
-        <p class="sec-tag">01: THE CHALLENGE</p>
-        <h2 class="sec-title">Infrastructure data buried in layers</h2>
-        <p class="sec-lead">Municipalities managing aging water infrastructure faced a critical gap: risk maps showed where pipes were, but not why they were at risk. Maintenance decisions relied on manual layer toggling, slow, error-prone, and invisible to field teams.</p>
-      </div>
+<!-- 03 -->
+<section class="c-sec" data-sec="The solution" data-num="03">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">03: The solution</p>
+      <h2 class="c-h2">One map. Two attributes.<br> Zero layer switching.</h2>
+      <p class="c-lead">The redesigned feature integrates pipe installation year and diameter directly into the risk assessment map using two simultaneous visual encodings, colour and line thickness, that engineers can read at a glance.</p>
+    </div>
 
-      <img src="images/knowaterleak/knowaterleak_before.png" alt="Map viewer before the redesign: pipes drawn as one uniform blue layer, with a separate leak-risk layer of grid cells coloured from green (low) to red (high)." class="cs-img">
+    <div class="c-ba kw-ba">
+      <figure class="c-ba-item">
+        <div class="c-ba-imgs">
+          <div><span class="tag">Before</span><img width="2048" height="1258" src="images/knowaterleak/pipes_before_web.webp" alt="Original pipe layer: every pipe drawn in the same blue, showing only where pipes are." loading="lazy"></div>
+          <div><span class="tag">After</span><img width="1024" height="680" src="images/knowaterleak/Pipes_1.webp" alt="Redesigned pipe layer: each pipe coloured by installation year and drawn thicker for larger diameters." loading="lazy"></div>
+        </div>
+        <figcaption class="c-cap">Pipe layer: one uniform colour becomes installation year (colour) and diameter (thickness)</figcaption>
+      </figure>
+      <figure class="c-ba-item">
+        <div class="c-ba-imgs">
+          <div><span class="tag">Before</span><img width="2048" height="1360" src="images/knowaterleak/knowaterleak_before.webp" alt="Map viewer before the redesign: pipes drawn as one uniform blue layer, with a separate leak-risk layer of grid cells coloured from green (low) to red (high)." loading="lazy"></div>
+          <div><span class="tag">After</span><img width="2048" height="1360" src="images/knowaterleak/Pipes_2.webp" alt="The same pipe layer combined with the leak-risk grid on one map." loading="lazy"></div>
+        </div>
+        <figcaption class="c-cap">Risk map: leak risk on a separate layer becomes pipe age and diameter read together with leak risk on one map</figcaption>
+      </figure>
+    </div>
 
-      <div class="prob-row">
-        <div class="prob-card">
-          <span class="card-num">P.01</span>
-          <h3 class="card-title">Layer overload</h3>
-          <p class="card-desc">Separate attribute layers caused visual clutter and overlapping data. Engineers toggled between views rather than seeing the full picture at once.</p>
-        </div>
-        <div class="prob-card">
-          <span class="card-num">P.02</span>
-          <h3 class="card-title">No contextual risk signal</h3>
-          <p class="card-desc">Risk maps lacked pipe installation year and diameter, the two attributes that most directly explain why a section is flagged as high-risk.</p>
-        </div>
-        <div class="prob-card">
-          <span class="card-num">P.03</span>
-          <h3 class="card-title">Reactive maintenance</h3>
-          <p class="card-desc">Without clear multi-attribute context, inspection decisions were driven by complaints rather than proactive, data-informed prioritisation.</p>
-        </div>
-      </div>
+    <div class="c-cards c4 c-block">
+      <article class="c-card"><span class="num">S.01</span><h3>Colour encoding</h3><p>Five-tone blue scale for pipe age. Darker means older, lighter means newer. Grey tones and dashed lines indicate missing data.</p></article>
+      <article class="c-card"><span class="num">S.02</span><h3>Thickness encoding</h3><p>Varying line weights for pipe diameter. Thicker lines represent larger pipes. Combines with colour to enable simultaneous multi-attribute reading.</p></article>
+      <article class="c-card"><span class="num">S.03</span><h3>Zoom-responsive display</h3><p>Visualisation adapts at different zoom levels, maintaining readability and detail whether reviewing a city-wide overview or a single street.</p></article>
+      <article class="c-card"><span class="num">S.04</span><h3>Scalable architecture</h3><p>Modular design accommodates future attribute additions without compromising clarity or usability as the platform evolves.</p></article>
     </div>
   </div>
+</section>
 
-  <!-- ========== 02: RESEARCH ========== -->
-  <div class="cs-sec cs-sec-white">
-    <div class="cs-cont cs-v-48-100">
-      <div class="narrow">
-        <p class="sec-tag">02: RESEARCH</p>
-        <h2 class="sec-title">Listening to engineers in the field</h2>
-        <p class="sec-lead">Contextual interviews with municipal engineers, infrastructure managers, and field teams revealed three consistent needs: contextual awareness of pipe conditions, quick visual interpretation, and clear prioritisation of risk hotspots.</p>
-      </div>
-
-      <div class="meth-list">
-        <div class="meth-item">
-          <div class="meth-badge">01</div>
-          <div class="meth-content">
-            <p class="meth-title">Contextual interviews</p>
-            <p class="meth-desc">Sessions with municipal engineers and infrastructure managers, focused on map usage, decision-making workflows, and inspection triggers.</p>
-          </div>
-        </div>
-        <div class="meth-item">
-          <div class="meth-badge">02</div>
-          <div class="meth-content">
-            <p class="meth-title">Field observation</p>
-            <p class="meth-desc">Observed inspection workflows and live map usage to capture real behaviour rather than self-reported patterns.</p>
-          </div>
-        </div>
-        <div class="meth-item">
-          <div class="meth-badge">03</div>
-          <div class="meth-content">
-            <p class="meth-title">Competitive audit</p>
-            <p class="meth-desc">Reviewed existing GIS and infrastructure management platforms to identify best practices in attribute visualisation.</p>
-          </div>
-        </div>
-      </div>
+<!-- 04 -->
+<section class="c-sec" data-sec="Outcomes" data-num="04">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">04: Outcomes</p>
+      <h2 class="c-h2 c-h2-wide">Faster decisions.<br> Fewer unnecessary inspections.</h2>
+      <p class="c-lead">The feature transformed how water utility engineers assess pipeline risk, eliminating layer switching and improving situational awareness for the entire maintenance team.</p>
+    </div>
+    <div class="c-metrics" style="--n:4">
+      <div class="c-metric"><span class="val">3×</span><span class="lbl">Faster risk assessment</span></div>
+      <div class="c-metric"><span class="val">0</span><span class="lbl">Layer switches needed</span></div>
+      <div class="c-metric"><span class="val">2</span><span class="lbl">Attributes in one view</span></div>
+      <div class="c-metric"><span class="val">✓</span><span class="lbl">Unnecessary fieldwork costs</span></div>
     </div>
   </div>
+</section>
 
-  <!-- ========== 03: THE SOLUTION ========== -->
-  <div class="cs-sec cs-sec-cream">
-    <div class="cs-cont">
-      <div class="narrow">
-        <p class="sec-tag">03: THE SOLUTION</p>
-        <h2 class="sec-title">One map. Two attributes. Zero layer switching.</h2>
-        <p class="sec-lead">The redesigned feature integrates pipe installation year and diameter directly into the risk assessment map using two simultaneous visual encodings, colour and line thickness, that engineers can read at a glance.</p>
-      </div>
-
-      <div class="cs-img-row">
-        <img src="images/knowaterleak/Pipes_1.webp" alt="Redesigned pipe layer: each pipe coloured by installation year and drawn thicker for larger diameters." class="cs-img kw-sol-img">
-        <img src="images/knowaterleak/Pipes_2.webp" alt="The same pipe layer combined with the leak-risk grid on one map." class="cs-img kw-sol-img">
-      </div>
-
-      <div class="sol-row">
-        <div class="sol-card">
-          <img src="images/icons/palette.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Colour encoding</h3>
-          <p class="sol-card-desc">Five-tone blue scale for pipe age. Darker means older, lighter means newer. Grey tones and dashed lines indicate missing data.</p>
-        </div>
-        <div class="sol-card">
-          <img src="images/icons/ruler.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Thickness encoding</h3>
-          <p class="sol-card-desc">Varying line weights for pipe diameter. Thicker lines represent larger pipes. Combines with colour to enable simultaneous multi-attribute reading.</p>
-        </div>
-        <div class="sol-card">
-          <img src="images/icons/magnifier.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Zoom-responsive display</h3>
-          <p class="sol-card-desc">Visualisation adapts at different zoom levels, maintaining readability and detail whether reviewing a city-wide overview or a single street.</p>
-        </div>
-        <div class="sol-card">
-          <img src="images/icons/triangle-ruler.svg" class="sol-card-icon" alt="" aria-hidden="true">
-          <h3 class="sol-card-title">Scalable architecture</h3>
-          <p class="sol-card-desc">Modular design accommodates future attribute additions without compromising clarity or usability as the platform evolves.</p>
-        </div>
-      </div>
+<!-- 05 -->
+<section class="c-sec" data-sec="Reflection" data-num="05">
+  <div class="wrap">
+    <div class="c-head">
+      <p class="label">05: Reflection</p>
+      <h2 class="c-h2">Insights</h2>
+      <p class="c-lead">Designing for specialists means respecting the mental models they’ve built over years. The solution succeeded not by replacing their workflow, but by encoding the information they already needed into the layer they already trusted.</p>
+    </div>
+    <div class="c-cards c2">
+      <article class="c-card"><span class="num">R.01</span><h3>Constraints reveal the real problem</h3><p>The limit of one map layer forced a more elegant encoding solution than multiple layers would have. What felt like a constraint became the design principle.</p></article>
+      <article class="c-card"><span class="num">R.02</span><h3>Data has grammar</h3><p>Colour and thickness each carry meaning. Mixing them requires careful hierarchy to avoid visual noise: the legend isn’t optional, it’s structural.</p></article>
+      <article class="c-card"><span class="num">R.03</span><h3>Trust the domain expert</h3><p>The most valuable insights came from watching engineers interact with maps, not from asking them what they wanted.</p></article>
+      <article class="c-card"><span class="num">R.04</span><h3>Scalability is a design decision</h3><p>Every encoding choice was evaluated for what it would mean when a third or fourth attribute needed to be added, future-proofing built in from the start.</p></article>
     </div>
   </div>
+</section>
 
-  <!-- ========== 04: OUTCOMES ========== -->
-  <div class="cs-sec cs-sec-dark">
-    <div class="cs-cont cs-v-80">
-      <div class="narrow">
-        <p class="sec-tag" style="color:rgba(255,255,255,0.5)">04: OUTCOMES</p>
-        <h2 class="sec-title sec-title-white kw-title-wide">Faster decisions.<br>Fewer unnecessary inspections.</h2>
-        <p class="sec-lead sec-lead-white">The feature transformed how water utility engineers assess pipeline risk, eliminating layer switching and improving situational awareness for the entire maintenance team.</p>
+<!-- NEXT -->
+<section class="c-next">
+  <div class="wrap">
+    <div class="c-next-top">
+      <div>
+        <p class="label">Next case study</p>
+        <h2 class="h1">Explore more work</h2>
       </div>
-
-      <div class="met-row">
-        <div class="met-item">
-          <span class="met-val">3×</span>
-          <span class="met-lbl">Faster risk assessment</span>
-        </div>
-        <div class="met-item">
-          <span class="met-val">0</span>
-          <span class="met-lbl">Layer switches needed</span>
-        </div>
-        <div class="met-item">
-          <span class="met-val">2</span>
-          <span class="met-lbl">Attributes simultaneous view</span>
-        </div>
-        <div class="met-item">
-          <span class="met-val">✓</span>
-          <span class="met-lbl">Unnecessary fieldwork costs</span>
-        </div>
-      </div>
+      <a class="btn btn-lg" href="./#work"><span>View all projects</span><i class="arr" aria-hidden="true">→</i></a>
     </div>
+    <a class="c-next-card" href="tasukete.html">
+      <div class="txt">
+        <span class="mono"><b>04</b> / 2019 · Product Design · AI Assistant</span>
+        <h3>Tasukete</h3>
+        <p>A local life assistant for foreign residents in Japan, combining an AI assistant, a trusted directory, and community knowledge.</p>
+        <span class="go">Read case study <i aria-hidden="true">→</i></span>
+      </div>
+      <div class="img"><img width="1800" height="1200" src="images/tasukete26/next.jpg" alt="" loading="lazy"></div>
+    </a>
   </div>
+</section>
 
-  <!-- ========== 05: REFLECTION ========== -->
-  <div class="cs-sec cs-sec-cream">
-    <div class="cs-cont">
-      <div class="narrow">
-        <p class="sec-tag">05: REFLECTION</p>
-        <h2 class="sec-title">Insights</h2>
-        <p class="sec-lead">Designing for specialists means respecting the mental models they've built over years. The solution succeeded not by replacing their workflow, but by encoding the information they already needed into the layer they already trusted.</p>
-      </div>
+</main>
 
-      <div class="rf-row">
-        <div class="rf-card">
-          <img src="images/icons/lock.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Constraints reveal the real problem</h3>
-          <p class="rf-desc">The limit of one map layer forced a more elegant encoding solution than multiple layers would have. What felt like a constraint became the design principle.</p>
-        </div>
-        <div class="rf-card">
-          <img src="images/icons/bar-chart.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Data has grammar</h3>
-          <p class="rf-desc">Colour and thickness each carry meaning. Mixing them requires careful hierarchy to avoid visual noise, the legend isn't optional, it's structural.</p>
-        </div>
-        <div class="rf-card">
-          <img src="images/icons/target.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Trust the domain expert</h3>
-          <p class="rf-desc">The most valuable insights came from watching engineers interact with maps, not from asking them what they wanted.</p>
-        </div>
-        <div class="rf-card">
-          <img src="images/icons/globe.svg" class="rf-icon" alt="" aria-hidden="true">
-          <h3 class="rf-title">Scalability is a design decision</h3>
-          <p class="rf-desc">Every encoding choice was evaluated for what it would mean when a third or fourth attribute needed to be added, future-proofing built in from the start.</p>
-        </div>
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-row">
+      <span class="foot-name">Denise Ventura</span>
+      <span class="mono foot-copy">© 2026. All rights reserved</span>
+      <div class="foot-links">
+        <a class="ulink" href="https://www.linkedin.com/in/denisefventura/" target="_blank" rel="noopener" aria-describedby="new-tab-note">LinkedIn</a>
+        <a class="ulink" href="https://github.com/deniseiferreira" target="_blank" rel="noopener" aria-describedby="new-tab-note">GitHub</a>
+        <a class="ulink" href="mailto:hey@deniseventura.design">Say Hello</a>
       </div>
     </div>
+    <div class="wordmark" aria-hidden="true"><span>Denise Ventura</span></div>
   </div>
+</footer>
 
-  <!-- ========== NEXT ========== -->
-  <div class="np-sec">
-    <p class="np-label">NEXT CASE STUDY</p>
-    <h2 class="np-title">Explore more work</h2>
-    <a href="index.html#work" class="np-btn">View all projects →</a>
-  </div>
+<p id="new-tab-note" hidden>Opens in a new tab</p>
 
-  </main>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <span class="footer-brand">Denise Ventura</span>
-    <span class="footer-copy">© 2026. All rights reserved</span>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/denisefventura/" target="_blank" rel="noopener" aria-describedby="new-tab-note">LinkedIn</a>
-      <a href="https://github.com/deniseiferreira" target="_blank" rel="noopener" aria-describedby="new-tab-note">GitHub</a>
-      <a href="mailto:hey@deniseventura.design">Say Hello</a>
-    </div>
-  </footer>
-  <footer class="m-footer">
-    <span class="m-footer-brand">Denise Ventura</span>
-    <span class="m-footer-copy">© 2026. All rights reserved</span>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/denisefventura/" target="_blank" rel="noopener" aria-describedby="new-tab-note">LinkedIn</a>
-      <a href="https://github.com/deniseiferreira" target="_blank" rel="noopener" aria-describedby="new-tab-note">GitHub</a>
-      <a href="mailto:hey@deniseventura.design">Say Hello</a>
-    </div>
-  </footer>
-
-  <p id="new-tab-note" hidden>Opens in a new tab</p>
-
+<script src="js/case.js"></script>
 </body>
 </html>
