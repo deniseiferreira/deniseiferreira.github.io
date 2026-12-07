@@ -1707,3 +1707,15 @@
     max-width: 100%;
   }
 }
+
+/* Garmin hero on desktop: the runner is a clear photo on the right, beside the text,
+   fading into the dark background on the left (where the text sits), at the top and at the bottom */
+@media (min-width: 901px) {
+  .c-hero.garmin-hero .c-hero-media { left: 48%; top: calc(var(--nav-h) + 56px); overflow: hidden; }
+  .c-hero.garmin-hero .c-hero-media img { object-position: 0% 15%; filter: grayscale(1) contrast(1.1) brightness(0.8); }
+  .c-hero.garmin-hero.garmin-hero .c-hero-media::after { /* class repeated so it wins over the general rule for heroes up to 1200px */
+    background:
+      linear-gradient(90deg, var(--bg) 0%, rgba(4, 5, 13, 0.75) 12%, rgba(4, 5, 13, 0.28) 38%, rgba(4, 5, 13, 0.28) 100%),
+      linear-gradient(180deg, var(--bg) 0%, rgba(4, 5, 13, 0) 22%, rgba(4, 5, 13, 0) 50%, rgba(4, 5, 13, 0.93) 74%, var(--bg) 100%);
+  }
+}
