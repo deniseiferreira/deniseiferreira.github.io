@@ -1153,29 +1153,17 @@ em { font-style: normal; color: var(--red); }
 
   .hero-cta { gap: 0; }
 
-  /* Panels become a native swipe carousel */
-  .how { height: auto; }
-  .how-sticky { position: relative; height: auto; overflow: visible; background: var(--bg); }
-  .how-track {
-    width: 100%;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-    transform: none !important;
-    align-items: stretch;
-  }
-  .how-track::-webkit-scrollbar { display: none; }
+  /* How section: same pinned scroll as desktop. Scrolling the page moves the panels sideways. */
   .panel {
-    width: 100%;
-    height: auto;
-    min-height: 0;
-    scroll-snap-align: start;
-    padding: 72px var(--gut) 112px;
+    padding: calc(var(--nav-h) + 16px) var(--gut) 88px;
+    gap: 20px;
     justify-content: flex-start;
   }
-  .panel-intro, .panel-contact { justify-content: center; }
   .panel-intro .panel-head { margin-top: 0; }
-  .panel-num { font-size: 152px; top: 24px; transform: none; }
+  .panel-num { font-size: 136px; top: calc(var(--nav-h) - 0.12em); }
+  .panel-head { gap: 24px; }
+  .cells li { padding-block: 12px; }
+  .cell-idx { margin-bottom: 4px; }
   .cells-6, .cells-4 { grid-template-columns: 1fr 1fr; column-gap: 16px; }
   .cells li { padding-right: 0; }
   .cells h3 { font-size: 16px; }
@@ -1190,10 +1178,10 @@ em { font-style: normal; color: var(--red); }
   .js .cells li { opacity: 1; transform: none; }
 
   .ruler { display: none; }
-  .case-link { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
-  .case-meta { flex-direction: row; align-items: baseline; justify-content: space-between; padding: 8px 6px 0; }
+  .case-link { grid-template-columns: 1fr; gap: 14px; padding: 16px; }
+  .case-meta { flex-direction: row; align-items: baseline; justify-content: space-between; padding: 8px 0 0; }
   .case-n { font-size: 34px; }
-  .case-body { padding: 0 6px 8px; }
+  .case-body { padding: 0 0 8px; }
   .case-vis { min-height: 240px; grid-row: 2; }
   .sec-head { grid-template-columns: 1fr; }
 
@@ -1216,11 +1204,16 @@ em { font-style: normal; color: var(--red); }
 
   .skills { grid-template-columns: 1fr; }
   .skills li, .skills li:nth-child(3) { padding-left: 0; border-right: 0; }
+  .skills h3 { margin-top: 4px; } /* one column: no need to line titles up across columns */
 
   .words-grid { gap: 24px; }
   .words-left { display: contents; }
-  .q-stage { padding-top: 70px; order: 3; }
-  .q-tabs { order: 4; margin-top: 24px; }
+  /* Phones and tablets: the names list comes first and the quote area takes the height of the
+     quote on show (set in main.js), so there is no empty gap under shorter quotes and nothing
+     the reader is looking at moves when quotes rotate */
+  .q-tabs { order: 3; margin-top: 8px; }
+  .q-stage { padding-top: 70px; order: 4; align-content: start; transition: height 0.6s var(--ease); }
+  .q { align-self: start; }
   .q-mark { font-size: 152px; }
 
   .foot-row { grid-template-columns: 1fr; justify-items: start; }
@@ -1381,12 +1374,12 @@ em { font-style: normal; color: var(--red); }
 .case-body > .case-cta { margin-top: auto; }
 .case-meta { padding: 18px 0 16px; }
 @media (max-width: 900px) {
-  .case-body { padding: 4px 6px 10px; }
+  .case-body { padding: 4px 0 10px; } /* text lines up with the card image */
   .case-body > .label { margin-bottom: 22px; }
   .case-body > .case-title { margin-bottom: 10px; }
   .case-body > .case-desc + .case-result { margin-top: 14px; }
   .case-body > :nth-last-child(2) { margin-bottom: 22px; }
-  .case-meta { padding: 8px 6px 0; }
+  .case-meta { padding: 8px 0 0; }
 }
 
 /* ==========================================================
@@ -1541,7 +1534,11 @@ h1, h2, h3, .c-title, .hero-title, .cta-title, .statement, .c-h2, .mega { overfl
 .impact .kw { overflow-wrap: normal; word-break: keep-all; } /* single words never split */
 .w > span { max-width: 100%; }
 /* How panels: if enlarged text spacing makes a panel's content taller than the screen, it scrolls instead of being cut off */
-.panel { overflow: hidden auto; scrollbar-width: none; }
+.panel { overflow: hidden; } /* taller content is revealed by the page scroll (see layoutHow in main.js) */
+/* soft fades where a tall panel's content goes under the nav (top) or the counter and arrows (bottom) */
+.panel.is-scrolled { --mask: linear-gradient(180deg, transparent calc(var(--nav-h) + 4px), #000 calc(var(--nav-h) + 40px)); -webkit-mask-image: var(--mask); mask-image: var(--mask); }
+.panel.has-more { --mask: linear-gradient(180deg, #000 calc(100% - 112px), transparent calc(100% - 84px)); -webkit-mask-image: var(--mask); mask-image: var(--mask); }
+.panel.is-scrolled.has-more { --mask: linear-gradient(180deg, transparent calc(var(--nav-h) + 4px), #000 calc(var(--nav-h) + 40px), #000 calc(100% - 112px), transparent calc(100% - 84px)); }
 .panel::-webkit-scrollbar { display: none; }
 .hero-title, .hero-title .ln { text-wrap: wrap; white-space: normal; }
 /* How panels on short laptop screens: tighten the vertical rhythm so content never runs into the counter and arrows */

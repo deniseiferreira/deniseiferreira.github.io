@@ -555,7 +555,7 @@
   line-height: 1;
   letter-spacing: -0.03em;
 }
-.c-screen-text p { color: var(--fg-2); font-size: clamp(16px, 1.15vw, 18px); font-size: round(nearest, clamp(16px, 1.15vw, 18px), 1px); line-height: 1.6; }
+.c-screen-text p:not(.label) { color: var(--fg-2); font-size: clamp(16px, 1.15vw, 18px); font-size: round(nearest, clamp(16px, 1.15vw, 18px), 1px); line-height: 1.6; }
 .c-checks { margin-top: 10px; border-top: 1px solid var(--line); }
 .c-checks li {
   display: grid;
@@ -1458,7 +1458,7 @@
   overflow-wrap: normal;
   word-break: keep-all;
   hyphens: none;
-  font-size: min(clamp(32px, 3.9vw, 72px), 9.6cqi); font-size: round(nearest, min(clamp(32px, 3.9vw, 72px), 9.6cqi), 8px);
+  font-size: min(clamp(24px, 3.9vw, 72px), 9.6cqi); font-size: round(down, min(clamp(24px, 3.9vw, 72px), 9.6cqi), 4px);
 }
 
 /* Heading that needs the full row to keep its requested line breaks */
@@ -1617,19 +1617,24 @@
     width: min(92vw, 480px);
     opacity: 0.28;
   }
+  /* the jar's "€0 / of €3,000 saved" label would sit over the intro text, so it is hidden while the jar is a background */
+  .c-hero.amc-hero.jar-bg .amc-jar .amt,
+  .c-hero.amc-hero.jar-bg .amc-jar .amt-sub { display: none; }
 }
 @media (min-width: 600px) and (max-width: 1180px) {
   .c-hero.amc-hero.jar-bg .amc-jar { right: -40px; top: calc(var(--nav-h) + 24px); width: min(52vw, 480px); }
 }
 
-/* Garmin hero on phones and tablets: crop on the runner (left third of the photo) and let it show above the text */
+/* Garmin hero on phones and tablets: the runner gets the top of the hero as a clear photo,
+   and the text starts below him over a dark fade (so both the photo and the text are easy to read) */
 @media (max-width: 900px) {
-  .c-hero.garmin-hero .c-hero-media img { object-position: 22% 30%; filter: grayscale(1) contrast(1.1) brightness(0.72); }
+  .c-hero.garmin-hero .c-hero-media img { height: 100%; object-position: 24% 18%; filter: grayscale(1) contrast(1.1) brightness(0.95); }
   .c-hero.garmin-hero .c-hero-media::after {
     background:
-      radial-gradient(90% 60% at 85% 110%, rgba(47, 70, 214, 0.4), transparent 65%),
-      linear-gradient(0deg, var(--bg) 0%, rgba(4, 5, 13, 0.9) 40%, rgba(4, 5, 13, 0.62) 62%, rgba(4, 5, 13, 0.3) 82%, rgba(4, 5, 13, 0.55) 100%);
+      radial-gradient(90% 50% at 85% 110%, rgba(47, 70, 214, 0.4), transparent 65%),
+      linear-gradient(0deg, var(--bg) 0%, rgba(4, 5, 13, 0.94) 48%, rgba(4, 5, 13, 0.55) 62%, rgba(4, 5, 13, 0.12) 78%, rgba(4, 5, 13, 0.5) 100%);
   }
+  .c-hero.garmin-hero .c-tags { margin-top: clamp(160px, 34vh, 320px); }
 }
 
 /* Outcome metrics on phones: centred figures and labels */
@@ -1665,3 +1670,40 @@
 .c-hero > .frame-corner.tl { left: max(var(--gut), calc((100% - 1680px) / 2 + var(--gut))); }
 .c-hero > .frame-corner.tr { right: max(var(--gut), calc((100% - 1680px) / 2 + var(--gut))); }
 .c-hud { left: max(var(--gut), calc((100% - 1680px) / 2 + var(--gut))); }
+
+/* Lightbox: the close button has its own row; image and caption sit together below it,
+   with the caption right under the image (long captions scroll) */
+.lightbox {
+  grid-template-rows: 44px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px var(--gut) 20px;
+}
+.lightbox button { position: static; grid-row: 1; justify-self: end; }
+.lb-fig {
+  grid-row: 2; align-self: center;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  width: 100%; max-height: 100%; min-height: 0; margin: 0;
+}
+.lightbox img { flex: 0 1 auto; min-height: 0; max-width: 100%; max-height: 100%; object-fit: contain; }
+.lightbox p {
+  position: static; flex: 0 0 auto;
+  width: 100%; max-width: 100ch;
+  max-height: 28vh; max-height: 28svh; overflow-y: auto;
+}
+@media (min-width: 901px) {
+  .lightbox { padding: 24px var(--gut) 28px; }
+}
+
+/* Prototype window on phones and tablets: exactly the phone's proportions (390 × 844), so Figma's mobile
+   viewer, which fits the screen to the frame's width, shows the whole screen. It never gets taller than
+   the visible screen, so the whole prototype is in view at once. */
+@media (max-width: 900px) {
+  .tk-device {
+    aspect-ratio: 390 / 844;
+    height: min(calc((100vw - 2 * var(--gut)) * 2.1641), calc(100vh - var(--nav-h) - 48px));
+    height: min(calc((100vw - 2 * var(--gut)) * 2.1641), calc(100svh - var(--nav-h) - 48px));
+    width: auto;
+    max-width: 100%;
+  }
+}

@@ -278,15 +278,35 @@
     }
   }
 
+  /* Scroll map for the pinned panels. Scrolling the page first reveals any part of a panel that is
+     taller than the screen (short phones, enlarged text), then slides sideways to the next panel. */
+  let overs = [], howTotal = 0;
+  function layoutHow() {
+    panels.forEach((p) => { p.scrollTop = 0; });
+    overs = panels.map((p) => Math.max(0, p.scrollHeight - p.clientHeight));
+    const vh = innerHeight;
+    howTotal = overs.reduce((a, b) => a + b, 0) + (N - 1) * vh;
+    how.style.height = `${vh + howTotal}px`;
+  }
+  const panelStart = (i) => { let d = 0; for (let j = 0; j < i; j++) d += overs[j] + innerHeight; return d; };
+
   function updateHow() {
-    if (!mqDesk.matches) return;
     const r = how.getBoundingClientRect();
-    const total = how.offsetHeight - innerHeight;
-    howP = clamp(-r.top / total, 0, 1);
+    let d = clamp(-r.top, 0, howTotal);
+    const vh = innerHeight;
+    let pos = N - 1;
+    for (let i = 0; i < N; i++) {
+      if (d <= overs[i]) { panels[i].scrollTop = d; pos = i; for (let j = i + 1; j < N; j++) panels[j].scrollTop = 0; break; }
+      panels[i].scrollTop = overs[i];
+      d -= overs[i];
+      if (i === N - 1) break;
+      if (d <= vh) { pos = i + d / vh; for (let j = i + 1; j < N; j++) panels[j].scrollTop = 0; break; }
+      d -= vh;
+    }
+    panels.forEach((p, i) => { p.classList.toggle("is-scrolled", p.scrollTop > 2); p.classList.toggle("has-more", p.scrollTop < overs[i] - 2); });
+    howP = pos / (N - 1);
     const vw = document.documentElement.clientWidth;
-    const x = howP * (N - 1) * vw;
-    track.style.transform = `translate3d(${-x}px,0,0)`;
-    const pos = howP * (N - 1);
+    track.style.transform = `translate3d(${-pos * vw}px,0,0)`;
     const idx = clamp(Math.round(pos), 0, N - 1);
     setActive(idx, pos);
     panels.forEach((p, i) => {
@@ -295,23 +315,12 @@
     });
   }
 
-  function updateSwipe() {
-    const vw = track.clientWidth;
-    const pos = track.scrollLeft / vw;
-    const idx = clamp(Math.round(pos), 0, N - 1);
-    setActive(idx, pos);
-  }
-  track.addEventListener("scroll", () => { if (!mqDesk.matches) updateSwipe(); }, { passive: true });
+  /* Phones and tablets use the same pinned scroll as desktop (no swipe carousel) */
 
   function go(dir) {
     const target = clamp(current + dir, 0, N - 1);
-    if (mqDesk.matches) {
-      const total = how.offsetHeight - innerHeight;
-      const top = how.getBoundingClientRect().top + scrollY;
-      scrollTo({ top: top + (target / (N - 1)) * total + 1, behavior: reduce ? "auto" : "smooth" });
-    } else {
-      track.scrollTo({ left: target * track.clientWidth, behavior: reduce ? "auto" : "smooth" });
-    }
+    const top = how.getBoundingClientRect().top + scrollY;
+    scrollTo({ top: top + panelStart(target) + 1, behavior: reduce ? "auto" : "smooth" });
   }
   prevBtn.addEventListener("click", () => go(-1));
   nextBtn.addEventListener("click", () => go(1));
@@ -319,12 +328,7 @@
     if (e.key === "ArrowRight") { go(1); e.preventDefault(); }
     if (e.key === "ArrowLeft") { go(-1); e.preventDefault(); }
   });
-  mqDesk.addEventListener("change", () => {
-    track.style.transform = "";
-    panels.forEach((p) => p.style.removeProperty("--par"));
-    onScroll();
-    if (!mqDesk.matches) updateSwipe();
-  });
+  mqDesk.addEventListener("change", () => onScroll());
 
   /* ==========================================================
      Timeline progress, nav state, scroll progress
@@ -361,9 +365,10 @@
     updateTimeline();
   }
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
-  addEventListener("resize", () => { setVW(); onScroll(); fitWordmark(); });
+  addEventListener("resize", () => { setVW(); layoutHow(); onScroll(); fitWordmark(); });
+  layoutHow();
+  if (document.fonts) document.fonts.ready.then(() => { layoutHow(); onScroll(); });
   onScroll();
-  if (!mqDesk.matches) updateSwipe();
   if (current < 0) setActive(0);
 
   /* ==========================================================
@@ -391,7 +396,19 @@
       b.style.animation = "none"; void b.offsetWidth; b.style.animation = "";
     });
     quotes.forEach((q, k) => q.classList.toggle("is-active", k === qi));
+    fitStage();
   }
+  // phones and tablets: the quote area is as tall as the quote on show (no empty gap under short quotes)
+  const qStage = $(".q-stage"), mqStack = matchMedia("(max-width: 900px)");
+  function fitStage() {
+    if (!qStage) return;
+    if (!mqStack.matches) { qStage.style.height = ""; return; }
+    qStage.style.height = `${parseFloat(getComputedStyle(qStage).paddingTop) + quotes[qi].offsetHeight}px`;
+  }
+  addEventListener("resize", fitStage);
+  mqStack.addEventListener("change", fitStage);
+  if (document.fonts) document.fonts.ready.then(fitStage);
+  fitStage();
   tabs.forEach((t, k) => {
     t.addEventListener("click", () => showQuote(k));
     t.querySelector(".q-bar b").addEventListener("animationend", () => { if (!reduce && k === qi) showQuote(qi + 1); });

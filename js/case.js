@@ -153,7 +153,7 @@
   lb.setAttribute("role", "dialog");
   lb.setAttribute("aria-modal", "true");
   lb.setAttribute("aria-label", "Image preview");
-  lb.innerHTML = '<img alt=""><p></p><button type="button" aria-label="Close">✕</button>';
+  lb.innerHTML = '<button type="button" aria-label="Close">✕</button><figure class="lb-fig"><img alt=""><p></p></figure>';
   document.body.appendChild(lb);
   const lbImg = $("img", lb), lbCap = $("p", lb), lbBtn = $("button", lb);
   let lastFocus = null;
